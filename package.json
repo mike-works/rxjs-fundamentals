@@ -30,7 +30,7 @@
   },
   "homepage": "https://github.com/mike-works/rx-workshop#readme",
   "dependencies": {
-    "express": "4.22.2",
+    "express": "4.22.3",
     "node-fetch": "2.7.0",
     "rxjs": "6.6.7",
     "socket.io": "2.5.1",
